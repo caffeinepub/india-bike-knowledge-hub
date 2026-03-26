@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Inter";
+  src: url("https://fonts.gstatic.com/s/inter/v13/UcCO3FwrK3iLTeHuS_fvQtMwCp50KnMw2boKoduKmMEVuLyfAZ9hiA.woff2")
+    format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    --radius: 0.5rem;
+    --background: 0.12 0.01 220;
+    --foreground: 0.96 0.005 200;
+    --card: 0.18 0.015 220;
+    --card-foreground: 0.96 0.005 200;
+    --popover: 0.16 0.012 220;
+    --popover-foreground: 0.96 0.005 200;
+    --primary: 0.79 0.12 188;
+    --primary-foreground: 0.12 0.01 220;
+    --secondary: 0.2 0.015 220;
+    --secondary-foreground: 0.96 0.005 200;
+    --muted: 0.22 0.012 220;
+    --muted-foreground: 0.68 0.018 210;
+    --accent: 0.79 0.12 188;
+    --accent-foreground: 0.12 0.01 220;
+    --destructive: 0.65 0.22 15;
+    --destructive-foreground: 0.96 0.005 200;
+    --border: 0.28 0.015 215;
+    --input: 0.28 0.015 215;
+    --ring: 0.79 0.12 188;
+    --chart-1: 0.79 0.12 188;
+    --chart-2: 0.65 0.22 15;
+    --chart-3: 0.69 0.15 150;
+    --chart-4: 0.75 0.14 55;
+    --chart-5: 0.6 0.18 290;
+    --sidebar: 0.16 0.012 220;
+    --sidebar-foreground: 0.96 0.005 200;
+    --sidebar-primary: 0.79 0.12 188;
+    --sidebar-primary-foreground: 0.12 0.01 220;
+    --sidebar-accent: 0.22 0.012 220;
+    --sidebar-accent-foreground: 0.96 0.005 200;
+    --sidebar-border: 0.28 0.015 215;
+    --sidebar-ring: 0.79 0.12 188;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Inter", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer utilities {
+  .text-gradient-cyan {
+    background: linear-gradient(
+      135deg,
+      oklch(0.79 0.12 188),
+      oklch(0.7 0.14 200)
+    );
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .hero-gradient {
+    background: linear-gradient(
+      135deg,
+      oklch(0.08 0.02 240) 0%,
+      oklch(0.11 0.015 225) 30%,
+      oklch(0.14 0.02 210) 60%,
+      oklch(0.1 0.03 200) 100%
+    );
+  }
+
+  .card-glow:hover {
+    box-shadow: 0 0 24px oklch(0.79 0.12 188 / 0.15);
+  }
+
+  .cyan-border-glow {
+    box-shadow: 0 0 0 1px oklch(0.79 0.12 188 / 0.5);
+  }
+}
